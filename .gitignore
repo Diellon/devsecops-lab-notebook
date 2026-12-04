@@ -1,0 +1,14 @@
+# Never commit secrets or private keys
+id_*
+!id_*.pub
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+*.kdbx
+*.ovpn
+# Packet captures can contain passwords and private traffic
+*.pcap
+*.pcapng
